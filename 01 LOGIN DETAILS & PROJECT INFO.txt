@@ -1,0 +1,9 @@
+**Database Name: onlinefoodphp**
+
+**Developed by Akash Nondi**
+
+**Admin Login Details**
+
+Username: admin
+Password: 123456
+
